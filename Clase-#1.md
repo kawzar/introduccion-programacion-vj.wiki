@@ -28,3 +28,7 @@ Link al stream [acá](https://www.youtube.com/watch?v=mFdWeGdTZwo)
 
 * Bonus track: 
 Si buscan por la internet (wikipedia, ponele), hay una manera matematica de determinar si un año es bisiesto. Hagan un programa que printee si un año es bisiesto.
+
+### Info útil
+* Operadores booleanos [(Microsoft Docs)](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/boolean-logical-operators)
+* if-else [(Microsoft Docs)](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/if-else)
