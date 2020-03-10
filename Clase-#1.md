@@ -18,3 +18,13 @@ Link al stream [acá](https://www.youtube.com/watch?v=mFdWeGdTZwo)
 
 	- Tabla de verdad
 ![tabla de verdades booleanas](https://i.imgur.com/PdmTBt8.jpg)
+
+### Ejercicios
+* Declarar dos numeros enteros (numero1 y numero2) y usar print para mostrar si numero1 es mas grande que numero2
+
+* Declarar tres numeros (A, B y C). Si A es mayor que B y C es distinto de 0, mostrar el resultado de multiplicar A por B y dividir todo por C. Si no, mostrar la suma de los tres numeros.
+
+* Declarar tres numeros con valores distintos y mostrar el numero que tenga el valor mas alto.
+
+* Bonus track: 
+Si buscan por la internet (wikipedia, ponele), hay una manera matematica de determinar si un año es bisiesto. Hagan un programa que printee si un año es bisiesto.
