@@ -14,3 +14,6 @@ Link al stream: [acá](https://youtu.be/zCPGk4mPZII)
 * Declarar dos variables, una para guardar un nombre (string) y otra para guardar la edad (int) y usar print() para mostrar por pantalla un mensaje del tipo "Martin tiene 25 años".
 * Declarar una variable de tipo booleano que sea verdadera si hace calor, falsa si no. Usar print() para mostrar "Prendo el calefactor" o "Prendo el ventilador" segun corresponda.
 * Declarar 3 floats numero1, numero2, numero3 con los valores que quieran y usen print() para mostrar el resultado de sumar numero1 y numero2, dividido numero3.
+
+### Links útiles
+* [Orden de ejecución de funciones en Unity](https://docs.unity3d.com/Manual/ExecutionOrder.html)
