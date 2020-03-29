@@ -1,6 +1,6 @@
 Link al stream [acá](https://www.youtube.com/watch?v=epUvaDzIDw0)
 
-### Temario
+## Temario
 * Introducción a la física de Unity: `RigidBody2D`, `colliders`
 * Implementación de salto para un personaje
 * Diferencias entre `Input.GetKey`, `Input.GetKeyDown`, `Input.GetKeyUp`
@@ -27,7 +27,7 @@ Pueden buscar mas info en la documentacion de Unity :)
 Hagan un cuadradito que se mueva horizontalmente usando el eje `"Horizontal"`. Declaren una propiedad `velocidadNormal `y otra `velocidadCorriendo`, ambas modificables desde Unity. 
 Hacer que el cuadradito se mueva a `velocidadNormal`, pero, si se esta apretando la tecla shift (`KeyCode.LeftShift`), la velocidad a la que se mueve el cuadradito sea `velocidadCorriendo`.
 
-## Link útiles
+## Links útiles
 * [Libro "Beginning C# Object Oriented Programming"](https://www.programming-book.com/download/?file=15270)
 * [Rigidbody (Unity manual)](https://docs.unity3d.com/Manual/class-Rigidbody.html)
 * [Collider2D (Unity manual)](https://docs.unity3d.com/Manual/Collider2D.html)
