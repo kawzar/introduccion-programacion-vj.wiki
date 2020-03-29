@@ -1,6 +1,6 @@
 Link al stream [acá](https://www.youtube.com/watch?v=mFdWeGdTZwo)
 
-### Temario
+## Temario
 * Lógica booleana. 
 	- Comparación  `(==, !=, >, <, >=, <=)`
 	1. `>` si es mayor (ejemplo `4 > 2`, “si tengo mas de 0 balas, puedo disparar”)
@@ -19,7 +19,7 @@ Link al stream [acá](https://www.youtube.com/watch?v=mFdWeGdTZwo)
 	- Tabla de verdad
 ![tabla de verdades booleanas](https://i.imgur.com/PdmTBt8.jpg)
 
-### Ejercicios
+## Ejercicios
 * Declarar dos numeros enteros (numero1 y numero2) y usar print para mostrar si numero1 es mas grande que numero2
 
 * Declarar tres numeros (A, B y C). Si A es mayor que B y C es distinto de 0, mostrar el resultado de multiplicar A por B y dividir todo por C. Si no, mostrar la suma de los tres numeros.
@@ -29,6 +29,6 @@ Link al stream [acá](https://www.youtube.com/watch?v=mFdWeGdTZwo)
 * Bonus track: 
 Si buscan por la internet (wikipedia, ponele), hay una manera matematica de determinar si un año es bisiesto. Hagan un programa que printee si un año es bisiesto.
 
-### Info útil
+## Info útil
 * Operadores booleanos [(Microsoft Docs)](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/boolean-logical-operators)
 * if-else [(Microsoft Docs)](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/if-else)
