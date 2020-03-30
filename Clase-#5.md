@@ -9,7 +9,7 @@ Link al stream [acá](https://www.youtube.com/watch?v=z3vy3-cnWZ0)
 * Hacer que la cámara siga a un personaje (usando la jerarquía)
 
 ### Código del stream
-El código del proyecto que usamos en el stream está disponible en este mismo GitHub. Si sabés usar git, podés clonar el repositorio. Si no, te invitamos a ir a la home de este repositorio, y bajar el código como una carpeta comprimida `.zip`, usando el botón que se muestra en la siguiente imagen:
+El código del proyecto que usamos en el stream está disponible en [este mismo GitHub](https://github.com/kawzar/introduccion-programacion-vj). Si sabés usar git, podés clonar el repositorio. Si no, te invitamos a ir a [la home de este repositorio](https://github.com/kawzar/introduccion-programacion-vj), y bajar el código como una carpeta comprimida `.zip`, usando el botón que se muestra en la siguiente imagen:
 ![Descargar código de GitHub como .zip](https://i.imgur.com/wjQpOah.png)
 
 ### Créditos de los assets utilizados:
