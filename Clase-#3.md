@@ -10,11 +10,11 @@ Link al stream [acá](https://www.youtube.com/watch?v=epUvaDzIDw0)
 * Método `Destroy`
 
 ## Ejercicios
-1. Agreguen monedas que se pueden agarrar y se destruyen cuando son agarradas (como hicimos en el stream). Ademas, declaren una variable de "score" y, cada vez que se agarre una moneda, incrementen ese score en 1.
+1. Agreguen monedas que se pueden agarrar y se destruyen cuando son agarradas (como hicimos en el stream). Ademas, declaren una variable de "`score`" y, cada vez que se agarre una moneda, incrementen ese score en 1.
 
-2. Usando GetComponent, agarren el componente SpriteRenderer del player. Cada vez que se toca la letra E, el color del sprite renderer tiene que cambiar a rojo. Cuando se suelta la letra E, el sprite tiene que volver a ser blanco.
+2. Usando `GetComponent`, agarren el componente `SpriteRenderer `del player. Cada vez que se toca la letra E, el color del sprite renderer tiene que cambiar a rojo. Cuando se suelta la letra E, el sprite tiene que volver a ser blanco.
 
- El color del SpriteRenderer se puede cambiar usando la propiedad **color** que es parte del renderer. Ademas, Unity nos facilita algunos colores predefinidos usando **Color**.
+ El color del `SpriteRenderer `se puede cambiar usando la propiedad **color** que es parte del renderer. Ademas, Unity nos facilita algunos colores predefinidos usando **Color**.
 Por ejemplo, para pintar nuestro renderer de color verde, hacemos:
 `SpriteRenderer rend;`
 `rend.color = Color.green;`
