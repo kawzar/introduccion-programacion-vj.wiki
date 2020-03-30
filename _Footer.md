@@ -23,4 +23,4 @@
 [4]: https://www.youtube.com/c/DVBahia
 [5]: https://discord.gg/rqhCbVq
 
-Hecho con 💚 y 🧉 por la Comunidad de Desarrolladores de Videojuegos de Bahía Blanca - [![alt text][5.2]][5][![alt text][2.2]][2][![alt text][1.2]][1][![alt text][3.2]][3][![alt text][4.2]][4]
+Hecho con 💚 y 🧉 por la Comunidad de Desarrolladores de Videojuegos de Bahía Blanca - [![alt text][5.2]][5]&nbsp;[![alt text][2.2]][2]&nbsp;[![alt text][1.2]][1]&nbsp;[![alt text][3.2]][3]&nbsp;[![alt text][4.2]][4]
