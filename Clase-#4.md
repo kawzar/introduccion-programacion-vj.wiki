@@ -6,7 +6,7 @@ Link al stream [acá](https://www.youtube.com/watch?v=rz2Mx59gMyM)
 * Bucles: uso de la estructura de control `for` y `while`
 
 ## Ejercicios
-Tenemos la implementacion a medias de un tamagotchi. Para probar que hace, pueden agregar el script `Tamagotchi.cs` a su proyecto, y luego a un game object de la escena. 
+Tenemos la implementacion a medias de un tamagotchi. El script está disponible [acá](https://gist.github.com/kawzar/37585b043c1fb497319cd60b89b05855) Para probar que hace, pueden agregar el script `Tamagotchi.cs` a su proyecto, y luego a un game object de la escena. 
 
 La tarea consiste en completar la implementación:
 * Completar los métodos `Feed` y `Shower `siguiendo las indicaciones de los comentarios
